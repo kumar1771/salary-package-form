@@ -1,0 +1,84 @@
+/* Body styling - full screen, centered form */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main form container */
+form {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 40px 35px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Form heading */
+h1 {
+    text-align: center;
+    color: #1f2937;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #4b5563;
+    margin-bottom: 5px;
+}
+
+/* Input and select fields */
+input, select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Input focus effect */
+input:focus, select:focus, textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* Submit button */
+button {
+    padding: 14px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Optional: smooth spacing between form elements */
+form > * {
+    margin-bottom: 15px;
+}
